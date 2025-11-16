@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">LayoutTest</string>
+    <string name="hint_input">请输入内容</string>
+    <string name="button_confirm">确定</string>
+    <string name="button_cancel">取消</string>
+    <string name="hello_world">Hello world!</string>
+    <string name="action_settings">Settings</string>
+
+</resources>
